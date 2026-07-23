@@ -1,0 +1,88 @@
+[
+  {
+    "title": "Hackathon \"Smart City\"",
+    "slug": "hackathon-smart-city-2",
+    "joinedAt": "November 2022",
+    "previewImg": "/hacktwo/hackathon-smart-city.svg",
+    "slides": [
+      {
+        "id": 1,
+        "src": "/hacktwo/cars.png",
+        "alt": "Cars"
+      },
+      {
+        "id": 2,
+        "src": "/hacktwo/parking.png",
+        "alt": "Parking"
+      },
+      {
+        "id": 3,
+        "src": "/hacktwo/stats.png",
+        "alt": "Stats"
+      }
+    ],
+    "description": "<p class=\"mb-4\">Our team proposed creating a <strong>single entry point</strong> for all users of the city's parking infrastructure. The platform would provide motorists with centralized access to parking-related services while enabling the city to offset the cost of infrastructure improvements. This would be achieved by generating additional revenue through paid integrations with value-added services for drivers, creating a sustainable funding model for future development.</p><p class=\"mb-4\">This solution has awarded us the <strong>2nd place</strong> in the Hackathon.</p>"
+  },
+  {
+    "title": "Hackathon \"Construction\"",
+    "slug": "hackathon-construction",
+    "joinedAt": "July 2022",
+    "previewImg": "",
+    "slides": [
+      {
+        "id": 1,
+        "src": "/kestate/slide1.png",
+        "alt": "Slide 1"
+      },
+      {
+        "id": 2,
+        "src": "/kestate/slide2.png",
+        "alt": "Slide 2"
+      },
+      {
+        "id": 3,
+        "src": "/kestate/slide3.png",
+        "alt": "Slide 3"
+      },
+      {
+        "id": 4,
+        "src": "/kestate/slide4.png",
+        "alt": "Slide 4"
+      },
+      {
+        "id": 5,
+        "src": "/kestate/slide5.png",
+        "alt": "Slide 5"
+      },
+      {
+        "id": 6,
+        "src": "/kestate/slide6.png",
+        "alt": "Slide 6"
+      },
+      {
+        "id": 7,
+        "src": "/kestate/slide7.png",
+        "alt": "Slide 7"
+      },
+      {
+        "id": 8,
+        "src": "/kestate/slide8.png",
+        "alt": "Slide 8"
+      },
+      {
+        "id": 9,
+        "src": "/kestate/slide9.png",
+        "alt": "Slide 9"
+      }
+    ],
+    "description": "<p class=\"mb-4\">Our team developed an ecosystem for seamless data exchange between real estate developers and real estate agencies. The platform enables agents to create property transactions directly linked to units from the developer's inventory (unit matrix), reserve properties, and track the status of deals throughout the entire sales process.</p><p class=\"mb-4\">This solution has awarded us the <strong>2nd place</strong> in the Hackathon.</p>"
+  },
+  {
+    "title": "Hackathon \"Smart City\"",
+    "slug": "hackathon-smart-city-1",
+    "joinedAt": "April 2022",
+    "previewImg": "",
+    "slides": [],
+    "description": "<p class=\"mb-4\">Our team developed a comprehensive solution for managing and optimizing urban infrastructure projects. The platform integrates various data sources to provide real-time insights into project progress, resource allocation, and potential risks.</p><p class=\"mb-4\">This solution has awarded us the <strong>3rd place</strong> in the Hackathon.</p><p>Unfortunately, I do not have any slides or images to showcase for this project as they were lost due to time.</p>"
+  }
+]
