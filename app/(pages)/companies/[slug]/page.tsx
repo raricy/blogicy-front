@@ -1,6 +1,6 @@
 import getPost from "../../../../lib/getCompany";
 
-export default async function ProjectPage({
+export default async function CompanyPage({
   params,
 }: {
   params: Promise<{ slug: string }>;
@@ -9,7 +9,7 @@ export default async function ProjectPage({
   const post = await getPost(slug);
 
   if (!post) {
-    return <div className="p-8">Project not found</div>;
+    return <div className="p-8">Company not found</div>;
   }
 
   return (

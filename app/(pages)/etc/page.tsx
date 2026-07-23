@@ -1,13 +1,13 @@
 import Link from "next/link";
-import { Company, getAllCompanies } from "../../../lib/getCompany";
+import { getAllProjects, Project } from "../../../lib/getProject";
 
-export default async function Projects() {
-  const companies: Company[] = (await getAllCompanies()) || [];
+export default async function EtcPage() {
+  const projects: Project[] = (await getAllProjects()) || [];
 
   return (
     <main className="flex flex-1 flex-col items-start gap-8 py-8 sm:py-10">
       <h1 className="text-3xl font-bold text-zinc-900 dark:text-zinc-100">
-        Companies
+        Et cetera
       </h1>
 
       <div className="w-full overflow-hidden border border-zinc-200/80 bg-white shadow-sm dark:border-zinc-800 dark:bg-zinc-950">
@@ -19,22 +19,21 @@ export default async function Projects() {
             </tr>
           </thead>
           <tbody>
-            {companies.map((c) => (
+            {projects.map((p) => (
               <tr
-                key={c.slug}
+                key={p.slug}
                 className="border-t border-zinc-200/80 dark:border-zinc-800"
               >
                 <td className="px-6 py-4">
                   <Link
-                    href={`/projects/${c.slug}`}
+                    href={`/etc/${p.slug}`}
                     className="text-base font-semibold text-zinc-900 hover:text-zinc-700 dark:text-zinc-100 dark:hover:text-white"
                   >
-                    {c.title}
+                    {p.title}
                   </Link>
                 </td>
                 <td className="px-6 py-4 text-zinc-600 dark:text-zinc-400">
-                  {c.joinedAt || ""}
-                  {c.joinedAt && c.leftAt ? ` — ${c.leftAt}` : c.leftAt || ""}
+                  {p.joinedAt || ""}
                 </td>
               </tr>
             ))}

@@ -11,15 +11,21 @@ export default function Header() {
       <nav className="text-lg text-zinc-700 dark:text-zinc-300">
         <Link
           href="/"
-          className="mr-4 transition hover:text-zinc-950 dark:hover:text-white text-xl"
+          className="transition hover:text-zinc-950 dark:hover:text-white text-xl"
         >
           home/
         </Link>
         <Link
-          href="/projects"
+          href="/companies"
           className="transition hover:text-zinc-950 dark:hover:text-white text-xl"
         >
           companies/
+        </Link>
+        <Link
+          href="/etc"
+          className="transition hover:text-zinc-950 dark:hover:text-white text-xl"
+        >
+          etc/
         </Link>
       </nav>
     </header>
