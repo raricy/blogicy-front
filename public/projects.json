@@ -1,6 +1,6 @@
 [
   {
-    "title": "Hackathon \"Smart City\"",
+    "title": "Hackathon «Smart City»",
     "slug": "hackathon-smart-city-2",
     "joinedAt": "November 2022",
     "previewImg": "/hacktwo/hackathon-smart-city.svg",
@@ -24,7 +24,7 @@
     "description": "<p class=\"mb-4\">Our team proposed creating a <strong>single entry point</strong> for all users of the city's parking infrastructure. The platform would provide motorists with centralized access to parking-related services while enabling the city to offset the cost of infrastructure improvements. This would be achieved by generating additional revenue through paid integrations with value-added services for drivers, creating a sustainable funding model for future development.</p><p class=\"mb-4\">This solution has awarded us the <strong>2nd place</strong> in the Hackathon.</p>"
   },
   {
-    "title": "Hackathon \"Construction\"",
+    "title": "Hackathon «Construction»",
     "slug": "hackathon-construction",
     "joinedAt": "July 2022",
     "previewImg": "",
@@ -78,7 +78,7 @@
     "description": "<p class=\"mb-4\">Our team developed an ecosystem for seamless data exchange between real estate developers and real estate agencies. The platform enables agents to create property transactions directly linked to units from the developer's inventory (unit matrix), reserve properties, and track the status of deals throughout the entire sales process.</p><p class=\"mb-4\">This solution has awarded us the <strong>2nd place</strong> in the Hackathon.</p>"
   },
   {
-    "title": "Hackathon \"Smart City\"",
+    "title": "Hackathon «Smart City»",
     "slug": "hackathon-smart-city-1",
     "joinedAt": "April 2022",
     "previewImg": "",
