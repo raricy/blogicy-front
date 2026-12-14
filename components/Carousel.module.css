@@ -1,0 +1,33 @@
+.carousel {
+  --swiper-navigation-color: var(--accent);
+  --swiper-navigation-size: 1.35rem;
+  width: 100%;
+  border: 1px solid var(--rule);
+  border-radius: .85rem;
+  background: var(--surface);
+}
+
+.slide {
+  position: relative;
+  height: clamp(15rem, 55vw, 36rem);
+  margin-inline: clamp(2.4rem, 5vw, 3.75rem);
+}
+
+.slide img {
+  object-fit: contain;
+}
+
+.carousel :global(.swiper-button-prev),
+.carousel :global(.swiper-button-next) {
+  width: 2rem;
+  height: 2rem;
+  border: 1px solid var(--rule);
+  border-radius: 50%;
+  background: var(--background);
+}
+
+.carousel :global(.swiper-button-prev) svg,
+.carousel :global(.swiper-button-next) svg {
+  width: .85rem;
+  height: .85rem;
+}

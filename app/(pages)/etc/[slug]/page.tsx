@@ -1,4 +1,3 @@
-import React from "react";
 import Carousel from "../../../../components/Carousel";
 import getProject from "../../../../lib/getProject";
 import Image from "next/image";
@@ -24,12 +23,11 @@ export default async function EtcSlugPage({
         </h2>
         <div dangerouslySetInnerHTML={{ __html: project.description }} />
         {project.previewImg && (
-          <div className="relative w-full h-48 mb-4">
-            <Image src={project.previewImg} alt={project.title} fill />
-          </div>
+          <Image src={project.previewImg} alt={slug === "hackathon-smart-city-2" ? "Go Green" : project.title} width={230} height={62}
+            className="my-6 h-auto max-w-full" />
         )}
         {project.slides && project.slides.length > 0 && (
-          <div className="relative h-lvh w-full py-6">
+          <div className="w-full py-6">
             <Carousel slides={project.slides} />
           </div>
         )}

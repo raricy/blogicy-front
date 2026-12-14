@@ -1,0 +1,82 @@
+.main {
+  flex: 1;
+  padding-block: clamp(2.5rem, 7vw, 5rem) 3rem;
+}
+
+.intro {
+  display: grid;
+  gap: .75rem;
+  margin-bottom: clamp(2rem, 5vw, 3.75rem);
+}
+
+.intro h1, .project h2 {
+  font-family: Georgia, serif;
+  font-weight: 700;
+  letter-spacing: -.035em;
+  line-height: 1.08;
+  text-wrap: balance;
+}
+
+.intro h1 { font-size: clamp(3rem, 8vw, 5.5rem); }
+.intro p { font-size: clamp(1.05rem, 2vw, 1.25rem); color: var(--muted); }
+.collection { list-style: none; padding: 0; border-top: 1px solid var(--rule); }
+.collection > li { border-bottom: 1px solid var(--rule); }
+
+.project {
+  display: grid;
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+  align-items: center;
+  gap: 1.5rem clamp(2rem, 6vw, 5rem);
+  padding-block: clamp(1.5rem, 4vw, 2.75rem);
+}
+
+.project:has(.copy:only-child) { grid-template-columns: minmax(0, 42rem); }
+.copy { display: grid; justify-items: start; gap: .9rem; }
+.meta { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem .8rem; color: var(--muted); font-size: .86rem; }
+.result { border: 1px solid var(--rule); border-radius: 100px; padding: .18rem .58rem; background: var(--surface); color: var(--accent); font-weight: 600; }
+.project h2 { font-size: clamp(1.85rem, 4.1vw, 3rem); }
+.project p { color: var(--muted); max-width: 52ch; }
+.caseLink { display: inline-flex; align-items: center; gap: .23rem; color: var(--accent); font-weight: 650; }
+.caseLink svg { width: .95rem; height: .95rem; transition: transform 210ms ease; }
+.caseLink:is(:hover, :focus-visible) svg { transform: translateX(.2rem); }
+
+.parking, .slide {
+  position: relative;
+  overflow: hidden;
+  border-radius: 1rem;
+  border: 1px solid var(--rule);
+}
+
+.parking {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(.55rem, 2vw, 1.3rem);
+  min-height: 16rem;
+  padding: clamp(1.15rem, 3vw, 2rem);
+  background: light-dark(#eff5e9, #27342b);
+}
+
+.phone {
+  position: relative;
+  width: min(39%, 8.5rem);
+  aspect-ratio: 222 / 480;
+  overflow: hidden;
+  border-radius: .8rem;
+  background: #edf2e8;
+  box-shadow: 0 10px 24px #17281840;
+}
+
+.phone:last-child { transform: translateY(.42rem); }
+.phone img { object-fit: cover; }
+.slide { aspect-ratio: 16 / 9; background: var(--surface); }
+.slide img { object-fit: contain; }
+
+@media (max-width: 700px) {
+  .project { grid-template-columns: 1fr; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .caseLink svg { transition: none; }
+  .caseLink:is(:hover, :focus-visible) svg { transform: none; }
+}
