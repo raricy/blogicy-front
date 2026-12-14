@@ -1,21 +1,27 @@
 import Carousel from "../../../../components/Carousel";
 import getProject from "../../../../lib/getProject";
 import Image from "next/image";
+import {notFound} from "next/navigation";
+import {getSharePage, shareMetadata} from "../../../../lib/shareMetadata";
 
-export default async function EtcSlugPage({
-  params,
-}: {
-  params: Promise<{ slug: string }>;
-}) {
+type Props = {params: Promise<{slug: string}>};
+
+export async function generateMetadata({params}: Props) {
+  const {slug} = await params;
+  const parts = ["project", slug];
+  const page = await getSharePage(parts);
+  if (!page) notFound();
+  return shareMetadata(parts, page);
+}
+
+export default async function EtcSlugPage({params}: Props) {
   const { slug } = await params;
   const project = await getProject(slug);
 
-  if (!project) {
-    return <div className="p-8">Project not found</div>;
-  }
+  if (!project) notFound();
 
   return (
-    <main className="flex flex-1 flex-col py-8 sm:py-10">
+    <main id="main-content" tabIndex={-1} className="flex flex-1 flex-col py-8 sm:py-10">
       <div className="prose prose-slate dark:prose-invert max-w-none">
         <h1 className="text-3xl font-bold">{project.title}</h1>
         <h2 className="text-lg font-semibold mb-4 text-gray-400 opacity-75">

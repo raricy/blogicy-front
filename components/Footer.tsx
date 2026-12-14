@@ -59,7 +59,7 @@ export default function Footer() {
         <legend className="sr-only">Theme</legend>
         {themes.map(({value, icon, label}) => (
           <label key={value} title={label}>
-            <input className="sr-only" type="radio" name={themeGroup} value={value}
+            <input type="radio" name={themeGroup} value={value}
               aria-label={label} checked={theme === value} onChange={() => changeTheme(value)} />
             <span><PortfolioIcon name={icon} /></span>
           </label>

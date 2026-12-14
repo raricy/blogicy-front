@@ -1,11 +1,14 @@
 import Link from "next/link";
 import { Company, getAllCompanies } from "../../../lib/getCompany";
+import {indexMetadata} from "../../../lib/shareMetadata";
+
+export const metadata = indexMetadata("experience");
 
 export default async function Companies() {
   const companies: Company[] = (await getAllCompanies()) || [];
 
   return (
-    <main className="flex flex-1 flex-col items-start gap-8 py-8 sm:py-10">
+    <main id="main-content" tabIndex={-1} className="flex flex-1 flex-col items-start gap-8 py-8 sm:py-10">
       <h1 className="text-3xl font-bold text-zinc-900 dark:text-zinc-100">
         Companies
       </h1>
@@ -27,7 +30,7 @@ export default async function Companies() {
                 <td className="px-6 py-4">
                   <Link
                     href={`/companies/${c.slug}`}
-                    className="text-base font-semibold text-zinc-900 hover:text-zinc-700 dark:text-zinc-100 dark:hover:text-white"
+                    className="inline-flex min-h-11 items-center text-base font-semibold text-zinc-900 hover:text-zinc-700 dark:text-zinc-100 dark:hover:text-white sm:min-h-0"
                   >
                     {c.title}
                   </Link>

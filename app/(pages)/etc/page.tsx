@@ -2,7 +2,10 @@ import Image from "next/image";
 import Link from "next/link";
 import {PortfolioIcon} from "../../../components/PortfolioIcons";
 import {getAllProjects} from "../../../lib/getProject";
+import {indexMetadata} from "../../../lib/shareMetadata";
 import styles from "./projects.module.css";
+
+export const metadata = indexMetadata("projects");
 
 const projectNotes: Record<string, {summary: string; result: string}> = {
   "hackathon-smart-city-2": {
@@ -23,7 +26,7 @@ export default async function ProjectsPage() {
   const projects = await getAllProjects();
 
   return (
-    <main className={styles.main}>
+    <main id="main-content" tabIndex={-1} className={styles.main}>
       <div className={styles.intro}>
         <h1>Projects</h1>
         <p>Hackathon projects in urban infrastructure and real estate.</p>

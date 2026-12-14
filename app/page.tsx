@@ -38,7 +38,7 @@ export default async function Home() {
   const companies = await getAllCompanies();
 
   return (
-    <main className={styles.main}>
+    <main id="main-content" tabIndex={-1} className={styles.main}>
       <section className={styles.intro} aria-labelledby="role">
         <h1 id="role">Backend Engineer</h1>
         <p>I build and improve backend systems for high-traffic products, with a focus on API design, database performance, and reliable infrastructure.</p>

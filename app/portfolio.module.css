@@ -20,6 +20,7 @@
 .intro h1 { font-size: clamp(2.75rem, 7vw, 5.5rem); }
 .intro p { font-size: clamp(1.05rem, 2vw, 1.25rem); max-width: 62ch; color: var(--muted); }
 .skills, .contacts { display: flex; flex-wrap: wrap; gap: .55rem; }
+.skills { align-items: center; }
 .skillGroup { min-width: 0; }
 .skillReveal {
   display: grid;
@@ -85,6 +86,13 @@
 .phones { width: 100%; height: auto; border-radius: .8rem; }
 .projects { margin-top: 1.6rem; }
 @media (max-width: 760px) {
+  .main { padding-block-start: 1.65rem; }
+  .intro { gap: .75rem; }
+  .skillAction button, .contacts a, .company a, .story a, .projects {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
   .case { grid-template-columns: 1fr; gap: .7rem; }
   .company { gap: .12rem; }
   .evidence, .phones { max-width: 30rem; }
