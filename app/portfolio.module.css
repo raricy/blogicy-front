@@ -1,0 +1,91 @@
+.main {
+  flex: 1;
+  padding-block: clamp(2.5rem, 7vw, 6rem) 2.5rem;
+}
+
+.intro {
+  display: grid;
+  justify-items: start;
+  gap: 1.15rem;
+  margin-bottom: clamp(3rem, 7vw, 5.5rem);
+}
+
+.intro h1, .sectionTitle, .story h3 {
+  font-family: Georgia, serif;
+  letter-spacing: -.035em;
+  font-weight: 700;
+  line-height: 1.08;
+}
+
+.intro h1 { font-size: clamp(2.75rem, 7vw, 5.5rem); }
+.intro p { font-size: clamp(1.05rem, 2vw, 1.25rem); max-width: 62ch; color: var(--muted); }
+.skills, .contacts { display: flex; flex-wrap: wrap; gap: .55rem; }
+.skillGroup { min-width: 0; }
+.skillReveal {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition: grid-template-rows 370ms cubic-bezier(.22, 1, .36, 1), opacity 240ms ease;
+}
+.skillReveal[data-expanded="true"] { grid-template-rows: 1fr; opacity: 1; }
+.skillRevealBody { min-height: 0; overflow: hidden; }
+.skillRevealBody ul { margin-top: .55rem; }
+.skills, .timeline { padding: 0; list-style: none; }
+.skills li { display: inline-flex; align-items: center; gap: .35rem; border: 1px solid var(--rule); border-radius: 2rem; padding: .23rem .68rem; font-size: .85rem; }
+.skills .skillAction { border: 0; padding: 0; }
+.skillAction button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 4.9rem;
+  gap: .3rem;
+  padding: .23rem .68rem;
+  border: 1px solid var(--rule);
+  border-radius: 2rem;
+  background: var(--surface);
+  color: var(--accent);
+  font-weight: 650;
+  cursor: pointer;
+}
+.skillAction button:hover { border-color: var(--accent); }
+.skillAction button svg { transition: transform 230ms ease; }
+.skillAction button[aria-expanded="true"] svg { transform: rotate(180deg); }
+.skills svg, .contacts svg { width: 1rem; height: 1rem; flex: none; }
+.skills svg { color: var(--accent); }
+.contacts a { display: inline-flex; align-items: center; gap: .45rem; padding: .6rem .88rem; border: 1px solid var(--rule); border-radius: .4rem; text-decoration: none; font-weight: 600; transition: background-color 200ms, border-color 200ms; }
+.contacts a:is(:hover, :focus-visible) { border-color: var(--accent); background: var(--surface); }
+.contacts .primary { background: var(--button); color: white; border-color: var(--button); }
+.contacts .primary:is(:hover, :focus-visible) { background: #2049b4; }
+.contactArrow { display: inline-flex; transition: transform 230ms cubic-bezier(.2, .75, .3, 1); }
+.contacts a:is(:hover, :focus-visible) .contactArrow { transform: translateX(.23rem); }
+.sectionTitle { font-size: clamp(1.95rem, 4vw, 3rem); margin-bottom: .85rem; }
+.case { display: grid; grid-template-columns: minmax(9rem, .75fr) minmax(13rem, 1.3fr) minmax(13rem, 1fr); gap: 1rem 2rem; padding-block: 1.55rem; border-top: 1px solid var(--rule); align-items: start; }
+.case:last-child { border-bottom: 1px solid var(--rule); }
+.company { display: grid; gap: .3rem; }
+.company a { width: fit-content; font-weight: 650; }
+.company span, .story p { color: var(--muted); }
+.company span { font-size: .82rem; }
+.story h3 { font-size: clamp(1.25rem, 2vw, 1.65rem); margin-bottom: .45rem; }
+.story a, .projects { display: inline-block; margin-top: .55rem; color: var(--accent); font-weight: 600; }
+.evidence { border-radius: .8rem; background: var(--surface); padding: 1rem; font-size: .83rem; }
+.evidence figcaption { font-weight: 650; margin-bottom: .65rem; }
+.measure { display: grid; grid-template-columns: 2.9rem minmax(2rem, 1fr) 3rem; align-items: center; gap: .45rem; margin-block: .45rem; }
+.measure strong { text-align: right; font-variant-numeric: tabular-nums; }
+.track { background: var(--rule); border-radius: 2rem; overflow: hidden; }
+.before, .after { height: .7rem; border-radius: inherit; background: var(--accent); }
+.after { width: 40%; }
+.after[data-animate] { animation: reduce-load 1.4s 350ms cubic-bezier(.16, 1, .3, 1) both; }
+@keyframes reduce-load { from { width: 100%; } to { width: 40%; } }
+@media (prefers-reduced-motion: reduce) {
+  .after[data-animate] { animation: none; }
+  .skillReveal, .skillAction button svg { transition: none; }
+  .contacts a, .contactArrow { transition: none; }
+  .contacts a:is(:hover, :focus-visible) .contactArrow { transform: none; }
+}
+.phones { width: 100%; height: auto; border-radius: .8rem; }
+.projects { margin-top: 1.6rem; }
+@media (max-width: 760px) {
+  .case { grid-template-columns: 1fr; gap: .7rem; }
+  .company { gap: .12rem; }
+  .evidence, .phones { max-width: 30rem; }
+}

@@ -1,0 +1,50 @@
+Gyumri,Armenia artyomsaakyants@
+Artyom Saakyants
+gmail.com +374 043 657077 in/artyom-saakyants raricydev.com
+SUMM
+ARY
+Senior Backend Engineer with 5+ years of proven experience architecting and scaling high-performance distributed systems.
+Expert in Node.js,
+TypeScript, and NestJS with demonstrated expertise in optimizing database performance, designing microservices architectures, and implementing
+CI/CD pipelines. Proven ability to lead technical initiatives and mentor engineering teams. Remote-ready professional seeking backend engineering
+opportunities.
+EXPERIENCE
+Senior Backend Engineer|News Media|Europe|February 2023 - April 2026
+•Led backend development for mission-critical, high-load services using Node.js and NestJS, successfully handling 3,000+ requests per second with
+99.9% uptime.
+•Optimized PostgreSQL database performance using Grafana, EXPLAIN ANALYZE, and pg_stat_statements, achieving 60% reduction in database
+load and improving query execution times by up to 80%.
+•Designed and implemented Docker-based development infrastructure with Docker Compose and automated CI/CD pipelines using GitLab CI,
+reducing deployment time from 45 minutes to 8 minutes.
+•Architected scalable, fault-tolerant microservices implementing circuit breakers, retry logic, and graceful degradation patterns for distributed
+systems.
+•Developed internal content management service reducing editorial workflow time by 30% while increasing content conversion rate by 50%.
+•Established backend development standards, conducted code reviews, and mentored junior engineers, resulting in 40% improvement in code
+quality metrics.
+Full Stack Engineer|K-Digital|Europe (Remote)|November 2022 - February 2023
+•Delivered 5+ custom web applications for commercial clients using React (frontend) and Node.js/NestJS (backend).
+•Designed and implemented RESTful APIs with authentication, authorization, validation, and error handling; documented APIs using
+Swagger/OpenAPI.
+•Managed complete software development lifecycle from requirements gathering through production deployment and maintenance.
+Backend Engineer|Flown|Europe (Remote)|August 2022 - November 2022
+•Developed scalable backend services for mobile social platform serving 50,000+ active users using Node.js and TypeScript.
+•Designed and implemented geolocation services for storing and processing travel routes with optimized real-time performance.
+•Built real-time WebSocket-based chat system with message history, typing indicators, and online status tracking.
+•Integrated payment providers and third-party logistics APIs with comprehensive error handling and webhook processing.
+Full Stack Engineer|K-Digital|Europe (Remote)|February 2021 - August 2022
+•Developed robust backend services for commercial web applications using Node.js, TypeScript, NestJS, and Express.js.
+•Designed RESTful APIs and relational database schemas for PostgreSQL and MySQL with query optimization and indexing.
+•Built Telegram bots integrating multiple external APIs with command parsing, state management, and error handling.
+•Configured Docker environments and deployment workflows using Docker Compose for development and production.
+E
+DUCATION
+Bachelor of Science in Computer Science|Southern Federal University|2025
+Associate's Degree in Information Systems|Krasnodar College of Electronic Instrumentation|2021
+SKILLS
+Backend: Node.js, NestJS, Express.js, TypeScript, JavaScript, REST APIs, GraphQL, Microservices Architecture.
+Databases: PostgreSQL, MySQL MongoDB, Redis, Database Optimization, Query Performance Tuning, Schema Design.
+Frontend: React, Next.js TypeScript, JavaScript, HTML, CSS.
+DevOps & Infrastructure: Docker, Docker Compose, Kubernetes, GitLab CI/CD, GitHub Actions, Linux, AWS, Cloud Deployment.
+Tools & Technologies: Git, GitLab, GitHub, WebSocket, Real-time Systems, Load Balancing, Grafana, Prometheus.
+Specialized Skills: High-load Service Architecture, Scalability Design, Fault-tolerance, Real-time Communication, Payment Integration, API
+Integration, Bot Development.

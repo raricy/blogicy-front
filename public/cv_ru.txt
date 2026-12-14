@@ -1,0 +1,56 @@
+artyomsaakyants@
+Artyom Saakyants
+gmail.com +79182338747 in/artyom-saakyants raricydev.com
+О СЕБЕ
+Senior Backend Engineer с более чем 5 годами опыта в проектировании и масштабировании высокопроизводительных распределённых
+систем. Эксперт в Node.js, TypeScript и NestJS с подтверждённым опытом оптимизации производительности баз данных,
+проектирования микросервисных архитектур и внедрения CI/CD-пайплайнов.
+Готов к удалённой работе и открыт к возможностям в сфере backend-разработки.
+ОПЫТ РАБОТЫ
+Senior Backend Engineer|News Media|Europe|February 2023 - April 2026
+•Руководил разработкой backend-части критически важных высоконагруженных сервисов на Node.js и NestJS, обеспечив стабильную
+обработку более 3 000 запросов в секунду при доступности 99,9%.
+•Оптимизировал производительность PostgreSQL с использованием Grafana, EXPLAIN ANALYZE и pg_stat_statements, снизив нагрузку на
+базу данных на 60% и сократив время выполнения запросов до 80%.
+•Спроектировал и внедрил инфраструктуру разработки на базе Docker и Docker Compose, а также автоматизированные CI/CD-
+пайплайны с использованием GitLab CI, сократив время деплоя с 45 до 8 минут.
+•Спроектировал масштабируемую и отказоустойчивую микросервисную архитектуру с реализацией паттернов circuit breaker, retry и
+graceful degradation для распределённых систем.
+•Разработал внутренний сервис управления контентом, сократив время редакционного процесса на 30% и увеличив конверсию
+контента на 50%.
+•Внедрил стандарты backend-разработки, проводил code review и менторил разработчиков, что позволило повысить показатели
+качества кода на 40%.
+Full Stack Engineer|K-Digital|Europe (Remote)|November 2022 - February 2023
+•Разработал и запустил более 5 кастомных веб-приложений для коммерческих клиентов на React (frontend) и Node.js/NestJS (backend).
+•Спроектировал и реализовал RESTful API с аутентификацией, авторизацией, валидацией и обработкой ошибок; документировал API с
+использованием Swagger/OpenAPI.
+•Управлял полным циклом разработки ПО — от сбора требований до деплоя в production и последующего сопровождения.
+Backend Engineer|Flown|Europe (Remote)|August 2022 - November 2022
+•Разработал масштабируемые backend-сервисы для мобильной социальной платформы с более чем 50 000 активных пользователей на
+Node.js и TypeScript.
+•Спроектировал и реализовал сервисы геолокации для хранения и обработки маршрутов поездок с оптимизацией производительности
+в реальном времени.
+•Разработал чат на базе WebSocket с поддержкой истории сообщений, индикаторов набора текста и отслеживания статуса
+пользователей онлайн.
+•Интегрировал платёжные системы и сторонние API логистических сервисов с комплексной обработкой ошибок и webhook-
+уведомлений.
+Full Stack Engineer|K-Digital|Europe (Remote)|February 2021 - August 2022
+•Разрабатывал надёжные backend-сервисы для коммерческих веб-приложений с использованием Node.js, TypeScript, NestJS и Express.js.
+•Проектировал RESTful API и схемы реляционных баз данных PostgreSQL и MySQL, включая оптимизацию запросов и настройку
+индексов.
+•Разрабатывал Telegram-ботов с интеграцией нескольких внешних API, реализуя обработку команд, управление состояниями и
+обработку ошибок.
+•Настраивал Docker-окружения и процессы деплоя с использованием Docker Compose для разработки и production.
+ОБРАЗОВАНИЕ
+Бакалавр компьютерных наук |Южный Федеральный Университет |2025
+Среднее профессиональное образование по специальности «Информационные системы»|Краснодарский
+Колледж Электронного Приборостроения |2021
+НАВЫКИ
+Backend: Node.js, NestJS, Express.js, TypeScript, JavaScript, REST APIs, GraphQL, Microservices Architecture.
+
+Databases: PostgreSQL, MySQL MongoDB, Redis, Database Optimization, Query Performance Tuning, Schema Design.
+Frontend: React, Next.js TypeScript, JavaScript, HTML, CSS.
+DevOps & Infrastructure: Docker, Docker Compose, Kubernetes, GitLab CI/CD, GitHub Actions, Linux, AWS, Cloud Deployment.
+Tools & Technologies: Git, GitLab, GitHub, WebSocket, Real-time Systems, Load Balancing, Grafana, Prometheus.
+Specialized Skills: High-load Service Architecture, Scalability Design, Fault-tolerance, Real-time Communication, Payment Integration, API
+Integration, Bot Development.
