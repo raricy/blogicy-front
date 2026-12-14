@@ -18,7 +18,12 @@ export default function Carousel(props: CarouselProps) {
       {props.slides.map((slide) => (
         <SwiperSlide key={slide.id}>
           <div className={styles.slide}>
-            <Image src={slide.src} alt={slide.alt} fill sizes="(max-width: 700px) 90vw, 1088px" />
+            <Image
+              src={slide.src}
+              alt={slide.alt}
+              fill
+              sizes="(max-width: 700px) 90vw, 1088px"
+            />
           </div>
         </SwiperSlide>
       ))}

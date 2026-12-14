@@ -1,12 +1,15 @@
 "use client";
 
-import {useEffect, useRef} from "react";
+import { useEffect, useRef } from "react";
 
 const initialLoad = 100;
 const finalLoad = 40;
 const finalLabel = `≈${finalLoad}%`;
 
-export default function InitialLoadBar({className, trackClassName}: {
+export default function InitialLoadBar({
+  className,
+  trackClassName,
+}: {
   className: string;
   trackClassName: string;
 }) {
@@ -35,23 +38,26 @@ export default function InitialLoadBar({className, trackClassName}: {
       if (progress < 1) frame = requestAnimationFrame(tick);
     }
 
-    const observer = new IntersectionObserver(([entry]) => {
-      if (!entry?.isIntersecting || entry.intersectionRatio < 0.5) return;
-      observer.disconnect();
-      if (reducedMotion.matches) return;
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (!entry?.isIntersecting || entry.intersectionRatio < 0.5) return;
+        observer.disconnect();
+        if (reducedMotion.matches) return;
 
-      try {
-        const key = "blogicy-load-chart-seen";
-        if (sessionStorage.getItem(key)) return;
-        sessionStorage.setItem(key, "1");
-      } catch {
-        return;
-      }
+        try {
+          const key = "blogicy-load-chart-seen";
+          if (sessionStorage.getItem(key)) return;
+          sessionStorage.setItem(key, "1");
+        } catch {
+          return;
+        }
 
-      render(initialLoad);
-      start = performance.now();
-      frame = requestAnimationFrame(tick);
-    }, {threshold: 0.5});
+        render(initialLoad);
+        start = performance.now();
+        frame = requestAnimationFrame(tick);
+      },
+      { threshold: 0.5 },
+    );
     observer.observe(chart);
 
     return () => {
@@ -63,10 +69,16 @@ export default function InitialLoadBar({className, trackClassName}: {
   return (
     <>
       <div className={trackClassName} aria-hidden="true">
-        <div ref={bar} className={className} style={{width: `${finalLoad}%`}} />
+        <div
+          ref={bar}
+          className={className}
+          style={{ width: `${finalLoad}%` }}
+        />
       </div>
       <strong>
-        <span ref={number} aria-hidden="true">{finalLabel}</span>
+        <span ref={number} aria-hidden="true">
+          {finalLabel}
+        </span>
         <span className="sr-only">Approximately {finalLoad}%</span>
       </strong>
     </>

@@ -1,8 +1,12 @@
 "use client";
 
-import {useCallback, useEffect, useRef, type ReactNode} from "react";
+import { useCallback, useEffect, useRef, type ReactNode } from "react";
 
-export default function Disclosure({className, label, children}: {
+export default function Disclosure({
+  className,
+  label,
+  children,
+}: {
   className: string;
   label: ReactNode;
   children: ReactNode;
@@ -34,7 +38,11 @@ export default function Disclosure({className, label, children}: {
   useEffect(() => {
     function closeOutside(event: PointerEvent) {
       const details = disclosure.current;
-      if (details?.open && event.target instanceof Node && !details.contains(event.target)) {
+      if (
+        details?.open &&
+        event.target instanceof Node &&
+        !details.contains(event.target)
+      ) {
         close();
       }
     }
@@ -47,7 +55,9 @@ export default function Disclosure({className, label, children}: {
   }, [close]);
 
   return (
-    <details ref={disclosure} className={className}
+    <details
+      ref={disclosure}
+      className={className}
       onAnimationEnd={(event) => {
         if (event.animationName === "disclosure-exit") finishClose();
       }}
@@ -57,18 +67,24 @@ export default function Disclosure({className, label, children}: {
           summary.current?.focus();
           close();
         }
-      }}>
-      <summary ref={summary} onClick={(event) => {
-        const details = disclosure.current;
-        if (!details?.open) return;
-        event.preventDefault();
-        if (details.hasAttribute("data-closing")) {
-          window.clearTimeout(closeTimer.current);
-          details.removeAttribute("data-closing");
-          return;
-        }
-        close();
-      }}>{label}</summary>
+      }}
+    >
+      <summary
+        ref={summary}
+        onClick={(event) => {
+          const details = disclosure.current;
+          if (!details?.open) return;
+          event.preventDefault();
+          if (details.hasAttribute("data-closing")) {
+            window.clearTimeout(closeTimer.current);
+            details.removeAttribute("data-closing");
+            return;
+          }
+          close();
+        }}
+      >
+        {label}
+      </summary>
       {children}
     </details>
   );
