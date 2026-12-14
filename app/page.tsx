@@ -80,7 +80,7 @@ export default async function Home() {
                   <figure className={styles.evidence}>
                     <figcaption>Relative PostgreSQL load</figcaption>
                     <div className={styles.measure}><span>Before</span><div className={styles.track}><div className={styles.before} /></div><strong>100%</strong></div>
-                    <div className={styles.measure}><span>After</span><div className={styles.track}><InitialLoadBar className={styles.after} /></div><strong>≈40%</strong></div>
+                    <div className={styles.measure}><span>After</span><InitialLoadBar className={styles.after} trackClassName={styles.track} /></div>
                   </figure>
                 )}
                 {slug === "flown" && (
