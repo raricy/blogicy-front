@@ -16,7 +16,8 @@ const indexes = {
   home: {
     path: "/",
     title: "Artyom Saakyants | Backend Engineer",
-    description: "Explore Artyom Saakyants’s work on backend APIs, PostgreSQL performance, and production infrastructure.",
+    description:
+      "Explore Artyom Saakyants’s work on backend APIs, databases, and production infrastructure.",
     label: "Engineering portfolio",
   },
   projects: {
